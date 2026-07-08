@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avarith UMKM — Direktori UMKM Lokal</title>
+<meta name="description" content="Temukan UMKM lokal di sekitarmu. Daftar gratis untuk pemilik usaha.">
+<link rel="canonical" href="https://market.avarithcore.com/">
+<meta property="og:title" content="Avarith UMKM — Direktori UMKM Lokal">
+<meta property="og:description" content="Temukan UMKM lokal di sekitarmu. Daftar gratis untuk pemilik usaha.">
+<meta property="og:url" content="https://market.avarithcore.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F3F3E0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body>
+
+<nav class="nav"><div class="in">
+  <a class="brand" href="index.html"><img class="logo" src="assets/logo.svg" alt=""><span>Avarith <b>UMKM</b></span></a>
+  <form class="search" id="searchForm">
+    <input id="q" placeholder="Cari… mis. “mie ayam murah yang buka”" aria-label="Pencarian" autocomplete="off">
+    <button type="submit" class="btn btn-p btn-sm">Cari</button>
+  </form>
+  <span class="grow"></span>
+  <span id="navAuth" class="navauth"></span>
+</div></nav>
+
+<main class="container">
+  <div class="dir">
+    <aside class="aside">
+      <div class="group cats" id="catList">
+        <span class="lbl">Kategori</span>
+        <!-- diisi JS -->
+      </div>
+      <div class="group">
+        <span class="lbl">Filter</span>
+        <label class="check"><input type="checkbox" id="fOpen"> Buka sekarang</label>
+      </div>
+      <div class="group">
+        <span class="lbl">Urutkan</span>
+        <select id="fSort">
+          <option value="baru">Terbaru</option>
+          <option value="nama">Nama A–Z</option>
+          <option value="dekat">Terdekat (izinkan lokasi)</option>
+        </select>
+      </div>
+    </aside>
+
+    <section>
+      <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px">
+        <h1 id="pageTitle">UMKM Lokal</h1>
+        <span class="muted small" id="countLabel"></span>
+      </div>
+      <div class="chips hide" id="smartChips" style="margin-bottom:16px"></div>
+      <div class="ai-panel hide" id="aiPanel" style="margin-bottom:16px" aria-live="polite"></div>
+      <div class="grid" id="grid" aria-live="polite">
+        <div class="empty"><div class="big">⏳</div><p>Memuat daftar UMKM…</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer"><div class="in">
+  <span>© 2026 Avarith UMKM — semua toko didaftarkan langsung oleh pemiliknya.</span>
+  <span class="flinks">
+    <a class="link" href="privasi.html">Kebijakan Privasi</a>
+    <a class="link" href="daftar.html">Daftarkan usahamu →</a>
+  </span>
+</div></footer>
+
+<script src="js/config.js?v=2"></script>
+<script src="js/util.js?v=2"></script>
+<script src="js/main.js?v=2"></script>
+</body>
+</html>

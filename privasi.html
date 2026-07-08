@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kebijakan Privasi — Avarith UMKM</title>
+<meta name="description" content="Kebijakan privasi Avarith UMKM: data apa yang kami kumpulkan, untuk apa, dan hakmu atas data itu.">
+<meta name="theme-color" content="#F3F3E0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body>
+
+<nav class="nav"><div class="in">
+  <a class="brand" href="index.html"><img class="logo" src="assets/logo.svg" alt=""><span>Avarith <b>UMKM</b></span></a>
+  <span class="grow"></span>
+  <span id="navAuth" class="navauth"></span>
+</div></nav>
+
+<main class="page-narrow prose">
+  <header>
+    <h1>Kebijakan Privasi</h1>
+    <p class="muted" style="margin-top:8px">Berlaku sejak 4 Juli 2026 · Avarith UMKM</p>
+  </header>
+
+  <div class="card-block">
+    <p>Avarith UMKM adalah direktori usaha lokal. Prinsip kami sederhana: <b>kami hanya menyimpan data yang kamu isi sendiri, dan hanya memakainya untuk menampilkan tokomu di direktori.</b> Tidak ada iklan, tidak ada pelacakan, dan data tidak dijual ke pihak mana pun.</p>
+
+    <h2>1. Data yang kami kumpulkan</h2>
+    <ul>
+      <li><b>Data akun</b> — nama, nomor WhatsApp, dan password. Password disimpan dalam bentuk hash (teracak satu arah), bukan teks asli, sehingga kami pun tidak bisa membacanya.</li>
+      <li><b>Data usaha</b> — nama usaha, kategori, nomor WhatsApp usaha, alamat, kisaran harga, jam buka, keunggulan, deskripsi, foto, dan (jika kamu pilih sendiri) titik koordinat lokasi.</li>
+      <li><b>Cookie sesi</b> — untuk pemilik akun: satu cookie teknis (HttpOnly) agar kamu tetap masuk selama maksimal 30 hari.</li>
+      <li><b>Cookie pengunjung anonim</b> — pengunjung biasa tidak perlu akun sama sekali. Browser hanya diberi satu ID acak (tanpa nama, tanpa profil) yang dipakai semata-mata untuk membatasi pemakaian wajar fitur Rekomendasi AI. Tidak ada cookie pelacak, iklan, atau analitik pihak ketiga.</li>
+    </ul>
+
+    <h2>2. Apa yang tampil ke publik</h2>
+    <p>Semua <b>data usaha</b> yang kamu daftarkan sengaja ditampilkan ke publik di direktori — termasuk nomor WhatsApp usaha, alamat, foto, dan titik lokasi — karena memang itulah tujuan direktori ini. <b>Data akunmu</b> (nomor WhatsApp login dan password) tidak pernah ditampilkan ke siapa pun.</p>
+
+    <h2>3. Fitur AI</h2>
+    <p>Jika pemilik usaha memakai tombol <i>Tulis dengan AI</i>, data usaha yang sudah diisi (nama, kategori, keunggulan, harga, alamat) dikirim ke penyedia layanan AI (Google Gemini atau Anthropic Claude) hanya untuk menghasilkan draf deskripsi. Jika pengunjung memakai <i>Rekomendasi AI</i>, kata pencarian yang diketik beserta data publik toko dikirim ke penyedia AI yang sama hanya untuk memilihkan toko yang cocok. Kami tidak pernah mengirim data akun, dan kedua fitur ini sepenuhnya opsional.</p>
+
+    <h2>4. Lokasi</h2>
+    <p>Titik koordinat toko hanya tersimpan jika kamu menekan tombol <i>Gunakan lokasi saat ini</i> saat mendaftar/mengedit. Lokasi pengunjung untuk fitur "terdekat" hanya dipakai sesaat di perangkat pengunjung sendiri dan tidak pernah dikirim ke server kami.</p>
+
+    <h2>5. Penyimpanan &amp; keamanan</h2>
+    <ul>
+      <li>Password di-hash dengan algoritma scrypt + salt unik per akun.</li>
+      <li>Sesi login memakai token acak di cookie HttpOnly (tidak bisa dibaca skrip).</li>
+      <li>Semua aksi tulis (mendaftar, mengedit, menghapus toko) hanya bisa dilakukan pemilik akun yang bersangkutan.</li>
+    </ul>
+
+    <h2>6. Hakmu atas data</h2>
+    <ul>
+      <li>Kamu bisa <b>mengubah atau menghapus</b> data toko kapan saja lewat halaman <a href="kelola.html">Toko Saya</a>. Menghapus toko juga menghapus foto-fotonya dari server.</li>
+      <li>Untuk menghapus akun beserta seluruh datanya, hubungi kami lewat kontak di bawah — kami proses secepatnya.</li>
+    </ul>
+
+    <h2>7. Perubahan kebijakan</h2>
+    <p>Jika kebijakan ini berubah, kami perbarui halaman ini beserta tanggal berlakunya. Perubahan besar akan kami umumkan di halaman utama.</p>
+
+    <h2>8. Kontak</h2>
+    <p>Pertanyaan soal privasi atau permintaan penghapusan data: <a href="mailto:felixcornelius5@gmail.com">felixcornelius5@gmail.com</a></p>
+  </div>
+</main>
+
+<footer class="footer"><div class="in">
+  <span>© 2026 Avarith UMKM — direktori usaha lokal.</span>
+  <a class="link" href="privasi.html">Kebijakan Privasi</a>
+</div></footer>
+
+<script src="js/config.js?v=2"></script>
+<script src="js/util.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masuk — Avarith UMKM</title>
+<meta name="description" content="Masuk atau buat akun pemilik usaha di Avarith UMKM.">
+<meta name="theme-color" content="#F3F3E0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body>
+
+<nav class="nav"><div class="in">
+  <a class="brand" href="index.html"><img class="logo" src="assets/logo.svg" alt=""><span>Avarith <b>UMKM</b></span></a>
+  <span class="grow"></span>
+  <a class="link" href="index.html">← Kembali ke direktori</a>
+</div></nav>
+
+<main class="page-narrow" style="max-width:460px">
+  <header style="text-align:center">
+    <h1>Akun Pemilik Usaha</h1>
+    <p class="muted" style="margin-top:8px">Satu akun untuk mendaftarkan dan mengelola semua tokomu.</p>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button type="button" class="on" id="tabLogin" role="tab">Masuk</button>
+    <button type="button" id="tabReg" role="tab">Buat Akun</button>
+  </div>
+
+  <!-- masuk -->
+  <form class="card-block" id="loginForm">
+    <div class="fgrid" style="grid-template-columns:1fr">
+      <div class="field"><label for="lWa">Nomor WhatsApp</label>
+        <input class="in" id="lWa" required inputmode="tel" autocomplete="username" placeholder="08xxxxxxxxxx"></div>
+      <div class="field"><label for="lPass">Password</label>
+        <input class="in" id="lPass" type="password" required autocomplete="current-password" placeholder="••••••••"></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:20px">
+      <button type="submit" class="btn btn-p btn-lg" id="btnLogin">Masuk</button>
+      <span class="hint err" id="loginErr" role="alert"></span>
+    </div>
+  </form>
+
+  <!-- buat akun -->
+  <form class="card-block hide" id="regForm">
+    <div class="fgrid" style="grid-template-columns:1fr">
+      <div class="field"><label for="rName">Nama Kamu</label>
+        <input class="in" id="rName" required maxlength="60" autocomplete="name" placeholder="mis. Budi Santoso"></div>
+      <div class="field"><label for="rWa">Nomor WhatsApp</label>
+        <input class="in" id="rWa" required inputmode="tel" autocomplete="username" placeholder="08xxxxxxxxxx">
+        <span class="hint">Dipakai untuk masuk. Tidak ditampilkan ke publik — nomor tokomu diisi terpisah saat mendaftarkan usaha.</span></div>
+      <div class="field"><label for="rPass">Password (min. 8 karakter)</label>
+        <input class="in" id="rPass" type="password" required minlength="8" autocomplete="new-password" placeholder="••••••••"></div>
+      <div class="field"><label for="rPass2">Ulangi Password</label>
+        <input class="in" id="rPass2" type="password" required autocomplete="new-password" placeholder="••••••••">
+        <span class="hint">Simpan baik-baik — belum ada fitur lupa password.</span></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:20px">
+      <button type="submit" class="btn btn-p btn-lg" id="btnReg">Buat Akun</button>
+      <span class="hint err" id="regErr" role="alert"></span>
+    </div>
+  </form>
+
+  <p class="hint" style="text-align:center">Dengan membuat akun, kamu menyetujui <a href="privasi.html">Kebijakan Privasi</a> kami.</p>
+</main>
+
+<footer class="footer"><div class="in">
+  <span>© 2026 Avarith UMKM — direktori usaha lokal.</span>
+  <a class="link" href="privasi.html">Kebijakan Privasi</a>
+</div></footer>
+
+<script src="js/config.js?v=2"></script>
+<script src="js/util.js?v=2"></script>
+<script src="js/masuk.js?v=2"></script>
+</body>
+</html>

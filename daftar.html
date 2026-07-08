@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftarkan Usaha — Avarith UMKM</title>
+<meta name="theme-color" content="#F3F3E0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body>
+
+<nav class="nav"><div class="in">
+  <a class="brand" href="index.html"><img class="logo" src="assets/logo.svg" alt=""><span>Avarith <b>UMKM</b></span></a>
+  <span class="grow"></span>
+  <a class="link hide-sm" href="index.html">← Kembali ke direktori</a>
+</div></nav>
+
+<main class="page-narrow">
+  <header>
+    <h1>Daftarkan usahamu</h1>
+    <p class="muted" style="margin-top:8px">Gratis, ±3 menit. Setelah terdaftar, tokomu langsung tampil di direktori dan pembeli bisa menghubungimu lewat WhatsApp.</p>
+  </header>
+
+  <form class="card-block" id="form">
+    <div class="fgrid">
+      <div class="field"><label for="fName">Nama Usaha *</label>
+        <input class="in" id="fName" required maxlength="80" placeholder="mis. Mie Ayam Pak Slamet"></div>
+      <div class="field"><label for="fCat">Kategori *</label>
+        <select class="in" id="fCat" required></select></div>
+
+      <div class="field"><label for="fWa">Nomor WhatsApp *</label>
+        <input class="in" id="fWa" required inputmode="tel" placeholder="08xxxxxxxxxx">
+        <span class="hint">Dipakai pembeli untuk menghubungimu. Tampil di halaman toko.</span></div>
+      <div class="field"><label for="fAddr">Alamat *</label>
+        <input class="in" id="fAddr" required maxlength="160" placeholder="Jl. Melati No. 4, Sleman"></div>
+
+      <div class="field"><label for="fPmin">Harga termurah (ribu Rp)</label>
+        <input class="in" id="fPmin" type="number" min="1" max="99999" placeholder="15"></div>
+      <div class="field"><label for="fPmax">Harga termahal (ribu Rp)</label>
+        <input class="in" id="fPmax" type="number" min="1" max="99999" placeholder="25"></div>
+
+      <div class="field"><label for="fDays">Hari buka</label>
+        <select class="in" id="fDays"></select></div>
+      <div class="field"><label>Jam buka – tutup</label>
+        <div style="display:flex;gap:8px;align-items:center">
+          <input class="in" id="fOpen" type="time" value="09:00">
+          <span class="muted">–</span>
+          <input class="in" id="fClose" type="time" value="21:00">
+        </div></div>
+
+      <div class="field wide"><label for="fFacts">Keunggulan usahamu (fakta, pisahkan koma)</label>
+        <input class="in" id="fFacts" maxlength="200" placeholder="mis. sejak 1998, mie buatan sendiri, ayam kampung asli">
+        <span class="hint">Dipakai AI untuk menulis deskripsi. Tulis yang benar-benar nyata — AI tidak akan mengarang.</span></div>
+
+      <div class="field wide">
+        <label for="fDesc">Deskripsi
+          <button type="button" class="ai-link" id="btnAI">✨ Tulis dengan AI</button>
+        </label>
+        <textarea class="in" id="fDesc" maxlength="600" placeholder="Ceritakan usahamu — atau klik “Tulis dengan AI” di atas."></textarea>
+        <span class="hint" id="aiHint"></span></div>
+
+      <div class="field wide"><label>Foto (maks. 3 — foto pertama jadi sampul)</label>
+        <div class="uploader" id="uploader">📷 Klik untuk pilih foto usaha / produk<input type="file" id="fPhotos" accept="image/*" multiple hidden></div>
+        <div class="previews" id="previews"></div></div>
+
+      <div class="field wide"><label>Titik lokasi (opsional — untuk fitur “terdekat”)</label>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <button type="button" class="btn btn-o btn-sm" id="btnGeo">📍 Gunakan lokasi saat ini</button>
+          <span class="hint" id="geoHint">Belum diatur. Ambil titik ini saat kamu sedang berada di tempat usaha.</span>
+        </div></div>
+    </div>
+
+    <div style="display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap">
+      <button type="submit" class="btn btn-p btn-lg" id="btnSubmit">Daftarkan Usaha</button>
+      <span class="hint err" id="formErr"></span>
+    </div>
+  </form>
+
+  <!-- panel sukses -->
+  <div class="card-block success-panel hide" id="success">
+    <h2>🎉 Usahamu sudah tampil!</h2>
+    <p class="muted" style="margin:10px 0 18px">Tokomu sudah masuk direktori. Kapan pun mau mengubah atau menghapusnya, buka menu <b>Toko Saya</b> setelah masuk dengan akunmu.</p>
+    <div class="field"><label>Halaman tokomu</label>
+      <div class="copybox"><span id="outStore"></span><button type="button" class="btn btn-o btn-sm" data-copy="outStore">Salin</button></div></div>
+    <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap">
+      <a class="btn btn-p" id="goStore" href="#">Lihat Toko Saya</a>
+      <a class="btn btn-o" href="kelola.html">Kelola Toko</a>
+      <a class="btn btn-o" href="index.html">Ke Direktori</a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer"><div class="in">
+  <span>© 2026 Avarith UMKM — direktori usaha lokal.</span>
+  <a class="link" href="privasi.html">Kebijakan Privasi</a>
+</div></footer>
+
+<script src="js/config.js?v=2"></script>
+<script src="js/util.js?v=2"></script>
+<script src="js/daftar.js?v=2"></script>
+</body>
+</html>

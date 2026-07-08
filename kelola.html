@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Saya — Avarith UMKM</title>
+<meta name="theme-color" content="#F3F3E0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/tokens.css?v=2">
+<link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body>
+
+<nav class="nav"><div class="in">
+  <a class="brand" href="index.html"><img class="logo" src="assets/logo.svg" alt=""><span>Avarith <b>UMKM</b></span></a>
+  <span class="grow"></span>
+  <a class="link hide-sm" href="index.html">← Kembali ke direktori</a>
+  <span id="navAuth" class="navauth"></span>
+</div></nav>
+
+<main class="page-narrow">
+  <!-- daftar toko milik akun -->
+  <div id="list" class="hide">
+    <header>
+      <h1>Toko Saya</h1>
+      <p class="muted" style="margin-top:8px">Semua usaha yang terdaftar dengan akunmu. Klik untuk mengedit.</p>
+    </header>
+    <div class="slist" id="storeList" style="margin-top:24px"></div>
+  </div>
+
+  <!-- editor -->
+  <div id="editor" class="hide">
+    <header style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap">
+      <h1>Edit toko</h1>
+      <a class="link small" id="viewStore" href="#">lihat halaman publik →</a>
+      <span class="grow" style="flex:1"></span>
+      <a class="link small" href="kelola.html">← semua toko</a>
+    </header>
+    <form class="card-block" id="form" style="margin-top:24px">
+      <div class="fgrid">
+        <div class="field"><label for="fName">Nama Usaha *</label><input class="in" id="fName" required maxlength="80"></div>
+        <div class="field"><label for="fCat">Kategori *</label><select class="in" id="fCat" required></select></div>
+        <div class="field"><label for="fWa">Nomor WhatsApp *</label><input class="in" id="fWa" required inputmode="tel"></div>
+        <div class="field"><label for="fAddr">Alamat *</label><input class="in" id="fAddr" required maxlength="160"></div>
+        <div class="field"><label for="fPmin">Harga termurah (ribu Rp)</label><input class="in" id="fPmin" type="number" min="1" max="99999"></div>
+        <div class="field"><label for="fPmax">Harga termahal (ribu Rp)</label><input class="in" id="fPmax" type="number" min="1" max="99999"></div>
+        <div class="field"><label for="fDays">Hari buka</label><select class="in" id="fDays"></select></div>
+        <div class="field"><label>Jam buka – tutup</label>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input class="in" id="fOpen" type="time"><span class="muted">–</span><input class="in" id="fClose" type="time">
+          </div></div>
+        <div class="field wide"><label for="fFacts">Keunggulan (fakta, pisahkan koma)</label>
+          <input class="in" id="fFacts" maxlength="200"></div>
+        <div class="field wide">
+          <label for="fDesc">Deskripsi <button type="button" class="ai-link" id="btnAI">✨ Tulis ulang dengan AI</button></label>
+          <textarea class="in" id="fDesc" maxlength="600"></textarea>
+          <span class="hint" id="aiHint"></span></div>
+        <div class="field wide"><label>Foto (maks. 3)</label>
+          <div class="uploader" id="uploader">📷 Klik untuk tambah foto<input type="file" id="fPhotos" accept="image/*" multiple hidden></div>
+          <div class="previews" id="previews"></div></div>
+        <div class="field wide"><label>Titik lokasi</label>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <button type="button" class="btn btn-o btn-sm" id="btnGeo">📍 Perbarui ke lokasi saat ini</button>
+            <span class="hint" id="geoHint"></span>
+          </div></div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap">
+        <button type="submit" class="btn btn-p btn-lg" id="btnSave">Simpan Perubahan</button>
+        <span class="hint err" id="formErr"></span>
+        <span class="grow" style="flex:1"></span>
+        <button type="button" class="btn btn-danger" id="btnDelete">Hapus Toko</button>
+      </div>
+      <p class="hint hide" id="deleteConfirm" style="margin-top:10px">
+        Yakin? Toko akan hilang permanen dari direktori.
+        <button type="button" class="btn btn-danger btn-sm" id="btnDeleteYes" style="margin-left:8px">Ya, hapus permanen</button>
+      </p>
+    </form>
+  </div>
+</main>
+
+<footer class="footer"><div class="in">
+  <span>© 2026 Avarith UMKM — direktori usaha lokal.</span>
+  <a class="link" href="privasi.html">Kebijakan Privasi</a>
+</div></footer>
+
+<script src="js/config.js?v=2"></script>
+<script src="js/util.js?v=2"></script>
+<script src="js/kelola.js?v=2"></script>
+</body>
+</html>
